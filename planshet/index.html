@@ -5,7 +5,7 @@
 const no=t=>{const p=document.querySelector("p");document.querySelector("u").hidden=true;document.querySelector("u").style.display="none";p.hidden=false;p.textContent=t};
 const key=(location.hash.match(/[0-9a-f]{32}/)||[])[0];
 if(!key)no("Сілтеме толық ашылмады. Хабарламадағы сілтемені қайта басыңыз. Ссылка открылась не целиком, нажмите её в сообщении ещё раз.");
-else try{const r=await fetch("p.bin?v=7fbe7c92"),n=1744205,b=new Uint8Array(n),rd=r.body.getReader();if(!r.ok)throw 0;let o=0;for(;;){const{done,value}=await rd.read();if(done)break;b.set(value,o);o+=value.length;document.querySelector("u i").style.transform="scaleX("+o/n+")"}
+else try{const r=await fetch("p.bin?v=a1260506"),n=1744237,b=new Uint8Array(n),rd=r.body.getReader();if(!r.ok)throw 0;let o=0;for(;;){const{done,value}=await rd.read();if(done)break;b.set(value,o);o+=value.length;document.querySelector("u i").style.transform="scaleX("+o/n+")"}
 const k=await crypto.subtle.importKey("raw",Uint8Array.from(key.match(/../g),x=>parseInt(x,16)),"AES-GCM",false,["decrypt"]),h=new TextDecoder().decode(await crypto.subtle.decrypt({name:"AES-GCM",iv:b.slice(0,12)},k,b.slice(12)));
 document.open();document.write(h);document.close()}catch(e){no("Ашылмады. Интернетті тексеріп, сілтемені қайта басыңыз. Не открылось, проверьте интернет и нажмите ссылку ещё раз.")}
 </script></body></html>
